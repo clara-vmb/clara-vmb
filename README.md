@@ -1,19 +1,19 @@
 <div align="center">
   <h1>Olá, sou a Clara Borges! <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyz/giphy.gif" width="35px" alt="Waving hand"></h1>
-  <h3>Este é meu perfil oficial aqui no GitHub para todos os projetos profissionais ✨</h3>
+  <h3>Este é meu perfil oficial aqui no GitHub para todos os projetos profissionais e de estudo. ✨</h3>
   <br>
 </div>
 
 ### 👩‍💻 Sobre Mim
 
-- 🔭 **Atualmente estou trabalhando em:** Desenvolvimento de automações e triagem de pesquisas com agentes de IA, criação de jogos no PICO-8 (Lua) e na construção de aplicações e ferramentas utilizando Python.
-- 📗 **Atualmente estou aprendendo:** C# e criação de projetos com workflow integrado com Claude Code.
-- 💻 **Busco colaborar em:** Ferramentas e dashboards que unam tecnologia com Psicologia Organizacional/RH e desenvolvimento de jogos indie.
-- 🔓 **Procuro me aprofundar em:** Prototipagem de hardware, otimização de fluxos de trabalho com integrações do GitHub/Jira e compliance.
-- 💬 **Pergunte-me sobre:** HR Business Partnering, metodologias de revisão sistemática de literatura (PRISMA), desenvolvimento com IAs agênticas e configurações focadas em privacidade.
+- 🔭 **Atualmente estou trabalhando em:** Desenvolvimento com IAs agênticas integradas a princípios de SOLID, TDD e boas práticas de programação. Criação esporádica de jogos no PICO-8 (Lua) e na construção de aplicações e ferramentas utilizando Python ou .NET.
+- 📗 **Atualmente estou aprendendo:** C# e criação de projetos com workflow integrado com Claude Code; TDD utilizando Python.
+- 💻 **Busco colaborar em:** Ferramentas que unam tecnologia com Psicologia Organizacional/RH.
+- 🔓 **Procuro me aprofundar em:** Infra. Ainda preciso aprender a levantar requisitos, levar uma aplicação de local a produção.
+- 💬 **Pergunte-me sobre:** HR Business Partnering, metodologias de revisão sistemática de literatura (PRISMA), desenvolvimento com IAs agênticas e configurações focadas em privacidade e Linux.
 - 📫 **Como me encontrar:** [Meu LinkedIn](https://www.linkedin.com/in/clara-borges-rh/)
 - 👍 **Pronomes:** Ela/dela.
-- 💥 **Curiosidades sobre mim:** Quando não estou trabalhando ou programando, jogando Breath of the Wild, fazendo algum artesanato com minha noiva e nossos pequenos, tocando bateria, aprendendo sobre investimentos com o grande Edu Moreira ou trocando altas ideias com a minha cachorra!
+- 💥 **Curiosidades sobre mim:** Quando não estou trabalhando ou programando, provavelmente me encontra jogando games retro, fazendo algum artesanato com minha noiva e nossos pequenos, tocando violão, aprendendo sobre investimentos ou trocando altas ideias com a minha cachorra!
 
 <br>
 
@@ -22,8 +22,10 @@
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white" alt="Linux Mint" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white" alt="Jira" />
